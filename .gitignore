@@ -1,0 +1,7 @@
+.env
+
+/vendor/
+/src/runtime/
+/src/web/assets/
+.idea/
+.vscode/
